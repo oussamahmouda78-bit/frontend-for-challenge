@@ -1,0 +1,12 @@
+---
+export const prerender = false; 
+
+import Layout from "../../layouts/Layout.astro";
+import ProjectIssuesPage from "../../components/ProjectIssuesPage";
+
+const { id } = Astro.params as { id: string };
+---
+
+<Layout title="Project Issues - Jira Clone">
+  <ProjectIssuesPage client:load projectId={id} />
+</Layout>
